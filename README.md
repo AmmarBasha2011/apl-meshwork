@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة meshwork للغة APL
 
 مكتبة meshwork للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `meshwork`.
